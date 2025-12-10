@@ -1,0 +1,5 @@
+package com.example.sistem_pakar_rekomendasi_menu_masakan_dengan_forward_chaining_menggunakan_flutter
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
